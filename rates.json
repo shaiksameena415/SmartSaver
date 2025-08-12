@@ -1,0 +1,82 @@
+{
+  "products": [
+    {
+      "name": "Regular Savings Account",
+      "rate": 2.5,
+      "minMonths": 1,
+      "maxMonths": 120,
+      "riskLevel": 0,
+      "liquidity": 1.0,
+      "tags": [
+        "emergency"
+      ],
+      "notes": "High liquidity. Suitable for emergency buffers; low returns."
+    },
+    {
+      "name": "Fixed Deposit (6\u201312 mo)",
+      "rate": 6.6,
+      "minMonths": 6,
+      "maxMonths": 12,
+      "riskLevel": 0,
+      "liquidity": 0.3,
+      "tags": [
+        "education",
+        "marriage"
+      ],
+      "notes": "Penalty for premature withdrawal. Consider laddering FDs for flexibility."
+    },
+    {
+      "name": "Post Office Monthly Income Scheme",
+      "rate": 7.4,
+      "minMonths": 12,
+      "maxMonths": 60,
+      "riskLevel": 0,
+      "liquidity": 0.2,
+      "tags": [
+        "education",
+        "marriage"
+      ],
+      "notes": "Government-backed. Check current rate & lock-in at branch."
+    },
+    {
+      "name": "Liquid Mutual Fund (Debt)",
+      "rate": 6.8,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "riskLevel": 1,
+      "liquidity": 0.9,
+      "tags": [
+        "emergency",
+        "business"
+      ],
+      "notes": "Generally stable; NAV fluctuates slightly. Exit loads may apply for very short holding."
+    },
+    {
+      "name": "Recurring Deposit (12\u201324 mo)",
+      "rate": 7.0,
+      "minMonths": 12,
+      "maxMonths": 24,
+      "riskLevel": 0,
+      "liquidity": 0.4,
+      "tags": [
+        "education",
+        "marriage",
+        "business"
+      ],
+      "notes": "Good for disciplined monthly saving. Premature closure penalty may apply."
+    },
+    {
+      "name": "PPF (Long-term)",
+      "rate": 7.1,
+      "minMonths": 60,
+      "maxMonths": 180,
+      "riskLevel": 0,
+      "liquidity": 0.1,
+      "tags": [
+        "education",
+        "marriage"
+      ],
+      "notes": "15-year term; tax benefits. Partial withdrawals after lock-in rules."
+    }
+  ]
+}
